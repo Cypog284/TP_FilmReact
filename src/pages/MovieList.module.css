@@ -1,0 +1,148 @@
+.container {
+  width: 100%;
+}
+
+
+.title {
+  margin-bottom: 12px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.search {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #444;
+  background: transparent;
+  color: inherit;
+  min-width: 260px;
+}
+
+.categories {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* 👇 IMPORTANT : texte forcé en noir pour éviter blanc sur blanc */
+.categoryBtn {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid #ddd;
+  background: #fff;
+  color: #111;          /* ✅ FIX texte visible */
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.categoryActive {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+}
+
+.categoryBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 260px));
+  gap: 16px;
+  justify-content: center;  
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.pageBtn {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: #fff;
+  color: #111;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.pageBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pageInfo {
+  font-weight: 600;
+}
+
+.recentSection {
+  margin: 10px 0 18px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.recentHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.recentTitle {
+  margin: 0;
+  font-size: 16px;
+}
+
+.recentHint {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.recentRow {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(120px, 140px);
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+.recentItem {
+  text-decoration: none;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.recentImg {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.recentName {
+  font-size: 12px;
+  line-height: 1.2;
+  color: var(--muted);
+}

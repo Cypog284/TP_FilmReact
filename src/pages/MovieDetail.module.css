@@ -1,0 +1,104 @@
+.container {
+  width: 100%;
+}
+
+
+.back {
+  text-decoration: none;
+  color: black;
+}
+
+.header {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.poster {
+  width: 220px;
+  border-radius: 12px;
+  background: #f2f2f2;
+}
+
+.details {
+  flex: 1;
+  min-width: 260px;
+}
+
+.meta {
+  color: #444;
+  margin: 0;
+}
+
+.overview {
+  margin-top: 12px;
+  line-height: 1.5;
+}
+
+.wishlistBtn {
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 1px solid #111;
+  margin-top: 10px;
+}
+
+.wishlistAdd {
+  background: #111;
+  color: #fff;
+}
+
+.wishlistRemove {
+  background: #fff;
+  color: #111;
+}
+
+.section {
+  margin-top: 24px;
+}
+
+.videoWrapper {
+  position: relative;
+  padding-top: 56.25%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+}
+
+.videoWrapper iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.castGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.actorCard {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.actorImg {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  object-fit: cover;
+  background: #f2f2f2;
+}
+
+.similarGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
